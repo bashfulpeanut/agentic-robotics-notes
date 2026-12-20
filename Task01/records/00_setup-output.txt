@@ -1,0 +1,12 @@
+=== 代码单元 1 ===
+环境已就绪（本地电脑）
+- 仓库位置：/workspace/scratch/792c104ecc15/course
+- MuJoCo 版本：3.8.1
+- 机械臂模型：已就绪
+
+=== 代码单元 2 ===
+叠积木脚本输出： 完成
+
+=== 代码单元 3 ===
+正在生成叠放过程动图（约 10–15 秒）……
+过程动图：/workspace/scratch/792c104ecc15/course/experiments/01/out/seed-1/replay.gif

@@ -5,6 +5,7 @@ Datawhale「How-Agentic：从零开始设计智能体」组队学习记录。包
 
 | 任务 | 实践内容 | 实验记录 |
 | --- | --- | --- |
+| [Task01](Task01/README.md) | 环境准备、评分器与执行记录 | [仿真记录](Task01/records/) |
 | [Task02](Task02/README.md) | 能力接口与入口门控 | [执行日志](Task02/logs/) |
 | [Task03](Task03/README.md) | 从顺序脚本到反馈编排 | [四组仿真实验记录](Task03/records/) |
 
