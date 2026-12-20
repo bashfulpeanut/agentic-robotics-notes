@@ -1,0 +1,52 @@
+robot=so101  task=stack  seed=51
+  0.00 s  决定  定位
+  0.00 s  1  locate(color=red)
+          返回 {"accepted": true, "finished": true, "x": 0.0998, "y": 0.1554, "z": 0.016, "yaw": 1.8282}
+          观测 {"gripper_position": [0.1886, -0.0084, 0.0894], "gripper_width": 0.0716}
+          blocks {"red": [0.0998, 0.1554, 0.016], "green": [0.1404, 0.0978, 0.016], "blue": [0.1559, -0.1326, 0.016]}
+  0.00 s  决定  定位
+  0.00 s  2  locate(color=green)
+          返回 {"accepted": true, "finished": true, "x": 0.1404, "y": 0.0978, "z": 0.016, "yaw": -0.6094}
+          观测 {"gripper_position": [0.1886, -0.0084, 0.0894], "gripper_width": 0.0716}
+          blocks {"red": [0.0998, 0.1554, 0.016], "green": [0.1404, 0.0978, 0.016], "blue": [0.1559, -0.1326, 0.016]}
+  0.00 s  决定  抓起红色积木
+  0.60 s  3  set_gripper(state=open)
+          返回 {"accepted": true, "finished": true, "width": 0.0716}
+          观测 {"gripper_position": [0.1885, -0.0084, 0.0893], "gripper_width": 0.0716}
+          blocks {"red": [0.0998, 0.1554, 0.0159], "green": [0.1404, 0.0978, 0.0159], "blue": [0.1559, -0.1326, 0.0159]}
+  0.60 s  决定  抓起红色积木
+  3.10 s  4  move_gripper(x=0.0998, y=0.1554, z=0.06, yaw=1.8282)
+          返回 {"accepted": true, "finished": true, "reached": true, "position_error": 0.0001}
+          观测 {"gripper_position": [0.0998, 0.1553, 0.0599], "gripper_width": 0.0716}
+          blocks {"red": [0.0998, 0.1554, 0.0159], "green": [0.1404, 0.0978, 0.0159], "blue": [0.1559, -0.1326, 0.0159]}
+  3.10 s  决定  抓起红色积木
+  3.83 s  5  move_gripper(x=0.0998, y=0.1554, z=0.012, yaw=1.8282)
+          返回 {"accepted": true, "finished": true, "reached": false, "position_error": 0.009}
+          观测 {"gripper_position": [0.1013, 0.1606, 0.0192], "gripper_width": 0.0716}
+          blocks {"red": [0.0998, 0.1553, 0.0159], "green": [0.1418, 0.0995, 0.0118], "blue": [0.1559, -0.1326, 0.0159]}
+  3.83 s  决定  抓起红色积木
+  4.56 s  6  move_gripper(x=0.0998, y=0.1554, z=0.06)
+          返回 {"accepted": true, "finished": true, "reached": true, "position_error": 0.0001}
+          观测 {"gripper_position": [0.0998, 0.1553, 0.0599], "gripper_width": 0.0716}
+          blocks {"red": [0.0998, 0.1553, 0.0159], "green": [0.1426, 0.0971, 0.0159], "blue": [0.1559, -0.1326, 0.0159]}
+  4.56 s  决定  抓起红色积木
+  4.56 s  7  locate(color=red)
+          返回 {"accepted": true, "finished": true, "x": 0.0998, "y": 0.1553, "z": 0.0159, "yaw": 1.8285}
+          观测 {"gripper_position": [0.0998, 0.1553, 0.0599], "gripper_width": 0.0716}
+          blocks {"red": [0.0998, 0.1553, 0.0159], "green": [0.1426, 0.0971, 0.0159], "blue": [0.1559, -0.1326, 0.0159]}
+  4.56 s  决定  抓起红色积木
+  4.82 s  8  move_gripper(x=0.0998, y=0.1553, z=0.06, yaw=-2.8839)
+          返回 {"accepted": true, "finished": true, "reached": false, "position_error": 0.0056}
+          观测 {"gripper_position": [0.1006, 0.1498, 0.0599], "gripper_width": 0.0716}
+          blocks {"red": [0.0998, 0.1553, 0.0159], "green": [0.1426, 0.0971, 0.0159], "blue": [0.1559, -0.1326, 0.0159]}
+  4.82 s  决定  抓起红色积木
+  5.62 s  9  move_gripper(x=0.0998, y=0.1553, z=0.012, yaw=-2.8839)
+          返回 {"accepted": true, "finished": true, "reached": true, "position_error": 0.0001}
+          观测 {"gripper_position": [0.0998, 0.1552, 0.0119], "gripper_width": 0.0716}
+          blocks {"red": [0.1, 0.1554, 0.0159], "green": [0.1426, 0.0971, 0.0159], "blue": [0.1559, -0.1326, 0.0159]}
+  5.62 s  决定  抓起红色积木
+  6.22 s  10  set_gripper(state=close)
+          返回 {"accepted": true, "finished": true, "width": 0.033}
+          观测 {"gripper_position": [0.0998, 0.1555, 0.0121], "gripper_width": 0.033}
+          blocks {"red": [0.0981, 0.1546, 0.0158], "green": [0.1426, 0.0971, 0.0159], "blue": [0.1559, -0.1326, 0.0159]}
+  6.22 s  结束  budget  用完了 10 轮的预算

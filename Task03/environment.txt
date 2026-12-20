@@ -1,0 +1,6 @@
+Python 3.12.16
+MuJoCo 3.8.1
+NumPy 2.5.5
+Linux
+Official model manifest: all 25 files verified
+Replay used official pre-recorded decisions, no API call.

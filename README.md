@@ -1,2 +1,18 @@
-# agentic-robotics-notes
-Datawhale 机器人智能体课程实践笔记、仿真实验记录与学习总结
+# 机器人智能体｜课程实践笔记
+Datawhale「How-Agentic：从零开始设计智能体」组队学习记录。包含学习总结、SO-101 机械臂仿真日志和实验结果。
+
+## 学习目录
+
+| 任务 | 实践内容 | 实验记录 |
+| --- | --- | --- |
+| [Task02](Task02/README.md) | 能力接口与入口门控 | [执行日志](Task02/logs/) |
+| [Task03](Task03/README.md) | 从顺序脚本到反馈编排 | [四组仿真实验记录](Task03/records/) |
+
+后续任务完成后将持续更新。
+
+## 课程资料
+
+- [Datawhale 机器人智能体开源仓库](https://github.com/datawhalechina/agentic-robotics)
+- [在线课程](https://datawhalechina.github.io/agentic-robotics/)
+
+本仓库为个人学习实践记录；课程原始资料版权和许可见课程仓库。

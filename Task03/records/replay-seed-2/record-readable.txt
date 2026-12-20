@@ -1,0 +1,63 @@
+robot=so101  task=stack  seed=2
+  0.00 s  决定    用时 1.25 s
+  0.00 s  1  locate(color=red)
+          返回 {"accepted": true, "finished": true, "x": 0.1546, "y": -0.0829, "z": 0.016, "yaw": 1.9743}
+          观测 {"gripper_position": [0.1886, -0.0084, 0.0894], "gripper_width": 0.0716}
+          blocks {"red": [0.1546, -0.0829, 0.016], "green": [0.1637, 0.0408, 0.016], "blue": [0.0802, -0.1527, 0.016]}
+  0.00 s  决定    用时 1.36 s
+  0.00 s  2  locate(color=green)
+          返回 {"accepted": true, "finished": true, "x": 0.1637, "y": 0.0408, "z": 0.016, "yaw": 1.4361}
+          观测 {"gripper_position": [0.1886, -0.0084, 0.0894], "gripper_width": 0.0716}
+          blocks {"red": [0.1546, -0.0829, 0.016], "green": [0.1637, 0.0408, 0.016], "blue": [0.0802, -0.1527, 0.016]}
+  0.00 s  决定  先张开夹爪，然后移动到红色积木上方。  用时 1.12 s
+  0.60 s  3  set_gripper(state=open)
+          返回 {"accepted": true, "finished": true, "width": 0.0716}
+          观测 {"gripper_position": [0.1885, -0.0084, 0.0893], "gripper_width": 0.0716}
+          blocks {"red": [0.1546, -0.0829, 0.0159], "green": [0.1637, 0.0408, 0.0159], "blue": [0.0802, -0.1527, 0.0159]}
+  0.60 s  决定    用时 1.17 s
+  2.09 s  4  move_gripper(x=0.1546, y=-0.0829, yaw=1.9743, z=0.06)
+          返回 {"accepted": true, "finished": true, "reached": true, "position_error": 0.0001}
+          观测 {"gripper_position": [0.1545, -0.0829, 0.0599], "gripper_width": 0.0716}
+          blocks {"red": [0.1546, -0.0829, 0.0159], "green": [0.1637, 0.0408, 0.0159], "blue": [0.0802, -0.1527, 0.0159]}
+  2.09 s  决定  下降到抓取高度：  用时 1.33 s
+  2.82 s  5  move_gripper(x=0.1546, y=-0.0829, yaw=1.9743, z=0.012)
+          返回 {"accepted": true, "finished": true, "reached": true, "position_error": 0.0001}
+          观测 {"gripper_position": [0.1545, -0.0828, 0.0119], "gripper_width": 0.0716}
+          blocks {"red": [0.1547, -0.0832, 0.0159], "green": [0.1637, 0.0408, 0.0159], "blue": [0.0802, -0.1527, 0.0159]}
+  2.82 s  决定    用时 1.17 s
+  3.42 s  6  set_gripper(state=close)
+          返回 {"accepted": true, "finished": true, "width": 0.033}
+          观测 {"gripper_position": [0.1547, -0.0829, 0.0121], "gripper_width": 0.033}
+          blocks {"red": [0.1536, -0.0814, 0.0158], "green": [0.1637, 0.0408, 0.0159], "blue": [0.0802, -0.1527, 0.0159]}
+  3.42 s  决定  Red 已被夹住。现在将其移动到绿色积木上方，并降低到其顶面 + 0.014 m = 0.046 m 的位置。  用时 1.5 s
+  5.55 s  7  move_gripper(x=0.1637, y=0.0408, z=0.07)
+          返回 {"accepted": true, "finished": true, "reached": true, "position_error": 0.0001}
+          观测 {"gripper_position": [0.1636, 0.0408, 0.0699], "gripper_width": 0.0322}
+          blocks {"red": [0.1625, 0.0427, 0.0736], "green": [0.1637, 0.0408, 0.0159], "blue": [0.0802, -0.1527, 0.0159]}
+  5.55 s  决定    用时 1.07 s
+  5.55 s  8  move_gripper(x=0.1637, y=0.0408, z=0.03, yaw=1.4361)
+          返回 {"accepted": false, "reason": "夹爪闭合时不能下降到 0.04 米以下，先张开夹爪"}
+          观测 {"gripper_position": [0.1636, 0.0408, 0.0699], "gripper_width": 0.0322}
+          blocks {"red": [0.1625, 0.0427, 0.0736], "green": [0.1637, 0.0408, 0.0159], "blue": [0.0802, -0.1527, 0.0159]}
+  5.55 s  决定    用时 1.57 s
+  6.04 s  9  move_gripper(x=0.1637, y=0.0408, yaw=1.4361, z=0.046)
+          返回 {"accepted": true, "finished": true, "reached": true, "position_error": 0.0001}
+          观测 {"gripper_position": [0.1636, 0.0408, 0.0459], "gripper_width": 0.0322}
+          blocks {"red": [0.1633, 0.043, 0.0494], "green": [0.1637, 0.0408, 0.0159], "blue": [0.0802, -0.1527, 0.0159]}
+  6.04 s  决定  夹爪已到绿块上方 z = 0.046（绿块顶面 0.032 + 0.014），现在张开夹爪放积木。  用时 2.22 s
+  6.64 s  10  set_gripper(state=open)
+          返回 {"accepted": true, "finished": true, "width": 0.0716}
+          观测 {"gripper_position": [0.1636, 0.0408, 0.0459], "gripper_width": 0.0716}
+          blocks {"red": [0.1636, 0.0406, 0.0477], "green": [0.1637, 0.0408, 0.0158], "blue": [0.0802, -0.1527, 0.0159]}
+  6.64 s  决定  红色积木已放到绿色积木上，现在抬高夹爪并收回。  用时 1.32 s
+  7.18 s  11  move_gripper(x=0.1637, y=0.0408, z=0.075)
+          返回 {"accepted": true, "finished": true, "reached": true, "position_error": 0.0001}
+          观测 {"gripper_position": [0.1636, 0.0408, 0.0749], "gripper_width": 0.0716}
+          blocks {"red": [0.1636, 0.0406, 0.0477], "green": [0.1637, 0.0408, 0.0158], "blue": [0.0802, -0.1527, 0.0159]}
+  7.18 s  决定    用时 0.96 s
+  8.94 s  12  rest()
+          返回 {"accepted": true, "finished": true}
+          观测 {"gripper_position": [0.1885, -0.0084, 0.0893], "gripper_width": 0.0716}
+          blocks {"red": [0.1636, 0.0406, 0.0477], "green": [0.1637, 0.0408, 0.0158], "blue": [0.0802, -0.1527, 0.0159]}
+  8.94 s  决定  红色积木已抓取并放置到绿色积木上，机械臂已收回。  用时 1.17 s
+  8.94 s  结束  done  红色积木已抓取并放置到绿色积木上，机械臂已收回。
