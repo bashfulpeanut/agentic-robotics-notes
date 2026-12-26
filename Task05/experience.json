@@ -1,0 +1,14 @@
+[
+  {
+    "when": "抓取积木时夹爪在邻近物体附近下降，放置目标的坐标被标记为失效，且相机仍能重新观测目标",
+    "do": "安全抬升后，在搬运到目标上方之前重新定位目标积木，用新坐标替换失效记录，再下降和放置。如果重新定位失败，不直接使用已失效的旧坐标。",
+    "from": {
+      "task": "stack",
+      "seed": 594,
+      "record": "records/stale-seed-594/record.jsonl",
+      "call_ids": [5, 9, 10],
+      "comparison_record": "records/remeasure-seed-594/record.jsonl",
+      "comparison_call_ids": [5, 8, 10]
+    }
+  }
+]
