@@ -1,0 +1,1 @@
+python run.py 1 --task belt --no-lower --latency 1 --out ../../Task06-materials/records/ttl-seed-1

@@ -1,0 +1,30 @@
+robot=so101  task=belt  seed=3  latency=0.0
+  0.00 s  决定  定位
+  0.00 s  1  locate(color=red)
+          返回 {"accepted": true, "finished": true, "x": 0.225, "y": 0.1026, "z": 0.018, "yaw": -1.6537}
+          观测 {"gripper_position": [0.1886, -0.0084, 0.0894], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.1026, 0.018], "green": [0.1196, -0.1401, 0.016], "blue": [0.1089, 0.1391, 0.016]}
+          状态 {"object": "red_block", "content": {"x": 0.225, "y": 0.1026, "z": 0.018, "yaw": -1.6537}, "source": "observed", "time": 0.0, "condition": "测得以后没有被碰过", "status": "visible"}
+  0.00 s  决定  定位
+  0.00 s  2  locate(color=green)
+          返回 {"accepted": true, "finished": true, "x": 0.1196, "y": -0.1401, "z": 0.016, "yaw": 1.2467}
+          观测 {"gripper_position": [0.1886, -0.0084, 0.0894], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.1026, 0.018], "green": [0.1196, -0.1401, 0.016], "blue": [0.1089, 0.1391, 0.016]}
+          状态 {"object": "green_block", "content": {"x": 0.1196, "y": -0.1401, "z": 0.016, "yaw": 1.2467}, "source": "observed", "time": 0.0, "condition": "测得以后没有被碰过", "status": "visible"}
+  0.00 s  决定  抓起红色积木
+  0.00 s  3  grasp(color=red)
+          返回 {"accepted": true, "finished": false, "achieved": null, "reason": "动作由下层执行，还没有结束，用 query 查询"}
+          观测 {"gripper_position": [0.1886, -0.0084, 0.0894], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.1026, 0.018], "green": [0.1196, -0.1401, 0.016], "blue": [0.1089, 0.1391, 0.016]}
+  0.00 s  决定  抓起红色积木
+  0.50 s  4  query(wait=0.5)
+          返回 {"accepted": true, "finished": true, "running": true, "achieved": null, "reason": "动作还在执行"}
+          观测 {"gripper_position": [0.2036, 0.0164, 0.0818], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.0976, 0.0179], "green": [0.1196, -0.1401, 0.0159], "blue": [0.1089, 0.1391, 0.0159]}
+  0.50 s  决定  抓起红色积木
+  1.00 s  5  query(wait=0.5)
+          返回 {"accepted": true, "finished": true, "running": true, "achieved": null, "reason": "动作还在执行"}
+          观测 {"gripper_position": [0.2149, 0.0437, 0.0744], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.0926, 0.0179], "green": [0.1196, -0.1401, 0.0159], "blue": [0.1089, 0.1391, 0.0159]}
+  1.30 s  结束  cancelled  收到了取消的请求
+          halted true

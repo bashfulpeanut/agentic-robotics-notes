@@ -1,0 +1,74 @@
+robot=so101  task=belt  seed=3  latency=0.0
+  0.00 s  决定  定位
+  0.00 s  1  locate(color=red)
+          返回 {"accepted": true, "finished": true, "x": 0.225, "y": 0.1026, "z": 0.018, "yaw": -1.6537}
+          观测 {"gripper_position": [0.1886, -0.0084, 0.0894], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.1026, 0.018], "green": [0.1196, -0.1401, 0.016], "blue": [0.1089, 0.1391, 0.016]}
+          状态 {"object": "red_block", "content": {"x": 0.225, "y": 0.1026, "z": 0.018, "yaw": -1.6537}, "source": "observed", "time": 0.0, "condition": "测得以后没有被碰过", "status": "visible"}
+  0.00 s  决定  定位
+  0.00 s  2  locate(color=green)
+          返回 {"accepted": true, "finished": true, "x": 0.1196, "y": -0.1401, "z": 0.016, "yaw": 1.2467}
+          观测 {"gripper_position": [0.1886, -0.0084, 0.0894], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.1026, 0.018], "green": [0.1196, -0.1401, 0.016], "blue": [0.1089, 0.1391, 0.016]}
+          状态 {"object": "green_block", "content": {"x": 0.1196, "y": -0.1401, "z": 0.016, "yaw": 1.2467}, "source": "observed", "time": 0.0, "condition": "测得以后没有被碰过", "status": "visible"}
+  0.00 s  决定  抓起红色积木
+  0.00 s  3  grasp(color=red)
+          返回 {"accepted": true, "finished": false, "achieved": null, "reason": "动作由下层执行，还没有结束，用 query 查询"}
+          观测 {"gripper_position": [0.1886, -0.0084, 0.0894], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.1026, 0.018], "green": [0.1196, -0.1401, 0.016], "blue": [0.1089, 0.1391, 0.016]}
+ 30.00 s  决定  抓起红色积木
+ 30.00 s  4  query(wait=0.5)
+          返回 {"accepted": true, "finished": true, "running": false, "action": {"name": "grasp", "arguments": {"color": "red"}}, "stopped_by": "condition", "cause": "", "seconds": 3.16, "position": [0.2247, 0.0753, 0.062], "width": 0.0327, "achieved": true}
+          观测 {"gripper_position": [0.2247, 0.0753, 0.0621], "gripper_width": 0.0321}
+          blocks {"red": [0.2246, 0.0774, 0.0634], "green": [0.1196, -0.1401, 0.0159], "blue": [0.1089, 0.1391, 0.0159]}
+          状态 {"object": "red_block", "content": {"x": 0.225, "y": 0.1026, "z": 0.018, "yaw": -1.6537}, "source": "observed", "time": 0.0, "condition": "测得以后没有被碰过", "status": "visible", "void": "在夹爪里"}
+ 30.00 s  决定  放到绿色积木上
+ 33.35 s  5  move_gripper(x=0.1196, y=-0.1401, z=0.06)
+          返回 {"accepted": true, "finished": true, "reached": true, "position_error": 0.0001, "achieved": true}
+          观测 {"gripper_position": [0.1195, -0.14, 0.0599], "gripper_width": 0.0321}
+          blocks {"red": [0.1198, -0.1379, 0.0612], "green": [0.1196, -0.1401, 0.0159], "blue": [0.1089, 0.1391, 0.0159]}
+ 33.35 s  决定  放到绿色积木上
+ 33.74 s  6  move_gripper(x=0.1196, y=-0.1401, z=0.046)
+          返回 {"accepted": true, "finished": true, "reached": true, "position_error": 0.0001, "achieved": true}
+          观测 {"gripper_position": [0.1196, -0.14, 0.046], "gripper_width": 0.0321}
+          blocks {"red": [0.1198, -0.1379, 0.0472], "green": [0.1196, -0.1401, 0.0155], "blue": [0.1089, 0.1391, 0.0159]}
+ 33.74 s  决定  放到绿色积木上
+ 34.34 s  7  set_gripper(state=open)
+          返回 {"accepted": true, "finished": true, "width": 0.0716, "achieved": true}
+          观测 {"gripper_position": [0.1195, -0.14, 0.0459], "gripper_width": 0.0716}
+          blocks {"red": [0.1201, -0.1391, 0.0477], "green": [0.1196, -0.1403, 0.0158], "blue": [0.1089, 0.1391, 0.0159]}
+          状态 {"object": "red_block", "content": {"x": 0.1195, "y": -0.14, "z": 0.0459}, "source": "inferred", "time": 34.34, "condition": "松开以后没有再定位", "status": "unknown"}
+ 34.34 s  决定  放到绿色积木上
+ 34.88 s  8  move_gripper(x=0.1196, y=-0.1401, z=0.075)
+          返回 {"accepted": true, "finished": true, "reached": true, "position_error": 0.0001, "achieved": true}
+          观测 {"gripper_position": [0.1196, -0.14, 0.0749], "gripper_width": 0.0716}
+          blocks {"red": [0.1201, -0.139, 0.0477], "green": [0.1196, -0.1403, 0.0158], "blue": [0.1089, 0.1391, 0.0159]}
+ 34.88 s  决定  放到绿色积木上
+ 34.88 s  9  locate(color=red)
+          返回 {"accepted": true, "finished": true, "x": 0.1201, "y": -0.139, "z": 0.0477, "yaw": -1.4387}
+          观测 {"gripper_position": [0.1196, -0.14, 0.0749], "gripper_width": 0.0716}
+          blocks {"red": [0.1201, -0.139, 0.0477], "green": [0.1196, -0.1403, 0.0158], "blue": [0.1089, 0.1391, 0.0159]}
+          状态 {"object": "red_block", "content": {"x": 0.1201, "y": -0.139, "z": 0.0477, "yaw": -1.4387}, "source": "observed", "time": 34.88, "condition": "测得以后没有被碰过", "status": "visible"}
+ 34.88 s  决定  放到绿色积木上
+ 34.88 s  10  locate(color=green)
+          返回 {"accepted": true, "finished": true, "visible": false}
+          观测 {"gripper_position": [0.1196, -0.14, 0.0749], "gripper_width": 0.0716}
+          blocks {"red": [0.1201, -0.139, 0.0477], "green": [0.1196, -0.1403, 0.0158], "blue": [0.1089, 0.1391, 0.0159]}
+          状态 {"object": "green_block", "content": {"x": 0.1196, "y": -0.1401, "z": 0.016, "yaw": 1.2467}, "source": "observed", "time": 0.0, "condition": "测得以后没有被碰过", "status": "hidden"}
+ 34.88 s  决定  收回
+ 36.63 s  11  rest()
+          返回 {"accepted": true, "finished": true}
+          观测 {"gripper_position": [0.1885, -0.0084, 0.0893], "gripper_width": 0.0716}
+          blocks {"red": [0.1201, -0.139, 0.0477], "green": [0.1196, -0.1403, 0.0158], "blue": [0.1089, 0.1391, 0.0159]}
+ 36.63 s  决定  各个阶段都已完成
+ 36.63 s  confirm  locate(color=red)
+          返回 {"accepted": true, "finished": true, "x": 0.1201, "y": -0.139, "z": 0.0477, "yaw": -1.4387}
+          观测 {"gripper_position": [0.1885, -0.0084, 0.0893], "gripper_width": 0.0716}
+          blocks {"red": [0.1201, -0.139, 0.0477], "green": [0.1196, -0.1403, 0.0158], "blue": [0.1089, 0.1391, 0.0159]}
+ 36.63 s  confirm  locate(color=green)
+          返回 {"accepted": true, "finished": true, "visible": false}
+          观测 {"gripper_position": [0.1885, -0.0084, 0.0893], "gripper_width": 0.0716}
+          blocks {"red": [0.1201, -0.139, 0.0477], "green": [0.1196, -0.1403, 0.0158], "blue": [0.1089, 0.1391, 0.0159]}
+ 36.63 s  确认  成立  红色积木的中心高 0.048 米，离绿色积木记下的位置 1.2 mm，绿色积木被它盖住了
+ 36.73 s  结束  done  各个阶段都已完成
+          halted true

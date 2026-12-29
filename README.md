@@ -10,6 +10,7 @@ Datawhale「How-Agentic：从零开始设计智能体」组队学习记录。包
 | [Task03](Task03/README.md) | 从顺序脚本到反馈编排 | [四组仿真实验记录](Task03/records/) |
 | [Task04](Task04/README.md) | 监控、结束确认与恢复 | [八组仿真实验记录](Task04/records/) |
 | [Task05](Task05/README.md) | 记忆：状态失效与重测 | [五组仿真实验记录](Task05/records/) |
+| [Task06](Task06/README.md) | 分层设计与恢复 | [分层图](Task06/layers.png) · [复现说明](Task06/REPRODUCE.md) · [八组记录](Task06/records/) |
 
 后续任务完成后将持续更新。
 

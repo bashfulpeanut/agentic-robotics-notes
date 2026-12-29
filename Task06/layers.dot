@@ -1,0 +1,20 @@
+digraph Layers {
+  graph [bgcolor="#F6F8FC", pad="0.34", nodesep="0.52", ranksep="0.64", labelloc=t, label="机器人智能体的分层设计", fontname="Noto Sans CJK SC", fontsize=25, fontcolor="#172C46", dpi=150];
+  node [shape=box, style="rounded,filled", fontname="Noto Sans CJK SC", fontsize=15, margin="0.28,0.20", color="#C5D5E7", penwidth=1.4, fontcolor="#172C46"];
+  edge [fontname="Noto Sans CJK SC", fontsize=11, color="#315F88", fontcolor="#315F88", penwidth=1.5, arrowsize=0.82];
+  decision [fillcolor="#DCEBFF", label="决策层  ·  慢\n决定抓哪个物体、放到哪里、何时恢复\n可由大模型或规则编排实现"];
+  policy [fillcolor="#E8F3DE", label="策略层  ·  可选\n读取最新观测，生成动作或动作块\n可用训练后的策略模型"];
+  control [fillcolor="#E2EFF0", label="控制层  ·  快\n逆运动学、关节指令、执行监控\n实验中的手写跟踪：50 Hz / 20 ms"];
+  body [fillcolor="#FFFFFF", label="机械臂与环境\n传送带、积木、相机、关节状态"];
+  harness [fillcolor="#FFF0D6", color="#E3C68D", label="Harness / 下层调度\n门控 · 指令有效期 · 执行上限\n超期停止旧动作并保持姿态\n报告原因、位置及夹爪宽度"];
+  decision -> policy [label="  任务目标、活动范围"];
+  policy -> decision [label="  执行反馈", constraint=false, color="#60838E"];
+  policy -> control [label="  动作块 / 目标"];
+  control -> policy [label="  最新观测", constraint=false, color="#60838E"];
+  decision -> harness [label="  grasp / query / stop"];
+  harness -> control [label="  实验6直接调用\n  不依赖训练策略"];
+  control -> harness [label="  状态与停止报告", constraint=false, color="#60838E"];
+  control -> body [label="  关节控制"];
+  body -> control [label="  传感器反馈",constraint=false,color="#60838E"];
+  {rank=same; policy; harness}
+}

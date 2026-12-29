@@ -1,0 +1,39 @@
+robot=so101  task=belt  seed=1  latency=1.0
+  1.00 s  决定  定位
+  1.00 s  1  locate(color=red)
+          返回 {"accepted": true, "finished": true, "x": 0.225, "y": 0.1054, "z": 0.0179, "yaw": 2.8303}
+          观测 {"gripper_position": [0.1885, -0.0084, 0.0893], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.1054, 0.0179], "green": [0.1482, 0.1189, 0.0159], "blue": [0.087, -0.182, 0.0159]}
+          状态 {"object": "red_block", "content": {"x": 0.225, "y": 0.1054, "z": 0.0179, "yaw": 2.8303}, "source": "observed", "time": 1.0, "condition": "测得以后没有被碰过", "status": "visible"}
+  2.00 s  决定  定位
+  2.00 s  2  locate(color=green)
+          返回 {"accepted": true, "finished": true, "x": 0.1482, "y": 0.1189, "z": 0.0159, "yaw": 0.71}
+          观测 {"gripper_position": [0.1885, -0.0084, 0.0893], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.0954, 0.0179], "green": [0.1482, 0.1189, 0.0159], "blue": [0.087, -0.182, 0.0159]}
+          状态 {"object": "green_block", "content": {"x": 0.1482, "y": 0.1189, "z": 0.0159, "yaw": 0.71}, "source": "observed", "time": 2.0, "condition": "测得以后没有被碰过", "status": "visible"}
+  3.00 s  决定  抓起红色积木
+  3.60 s  3  set_gripper(state=open)
+          返回 {"accepted": true, "finished": true, "width": 0.0716, "achieved": true}
+          观测 {"gripper_position": [0.1885, -0.0084, 0.0893], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.0794, 0.0179], "green": [0.1482, 0.1189, 0.0159], "blue": [0.087, -0.182, 0.0159]}
+  4.60 s  决定  抓起红色积木
+  4.60 s  4  locate(color=red)
+          返回 {"accepted": true, "finished": true, "x": 0.225, "y": 0.0694, "z": 0.0179, "yaw": 2.8303}
+          观测 {"gripper_position": [0.1885, -0.0084, 0.0893], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.0694, 0.0179], "green": [0.1482, 0.1189, 0.0159], "blue": [0.087, -0.182, 0.0159]}
+          状态 {"object": "red_block", "content": {"x": 0.225, "y": 0.0694, "z": 0.0179, "yaw": 2.8303}, "source": "observed", "time": 4.6, "condition": "测得以后没有被碰过", "status": "visible"}
+  5.60 s  决定  抓起红色积木
+  5.60 s  5  locate(color=red)
+          返回 {"accepted": true, "finished": true, "x": 0.225, "y": 0.0594, "z": 0.0179, "yaw": 2.8303}
+          观测 {"gripper_position": [0.1885, -0.0084, 0.0893], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.0594, 0.0179], "green": [0.1482, 0.1189, 0.0159], "blue": [0.087, -0.182, 0.0159]}
+          状态 {"object": "red_block", "content": {"x": 0.225, "y": 0.0594, "z": 0.0179, "yaw": 2.8303}, "source": "observed", "time": 5.6, "condition": "测得以后没有被碰过", "status": "visible"}
+  6.60 s  决定  抓起红色积木
+  6.60 s  6  locate(color=red)
+          返回 {"accepted": true, "finished": true, "x": 0.225, "y": 0.0494, "z": 0.0179, "yaw": 2.8303}
+          观测 {"gripper_position": [0.1885, -0.0084, 0.0893], "gripper_width": 0.0716}
+          blocks {"red": [0.225, 0.0494, 0.0179], "green": [0.1482, 0.1189, 0.0159], "blue": [0.087, -0.182, 0.0159]}
+          状态 {"object": "red_block", "content": {"x": 0.225, "y": 0.0494, "z": 0.0179, "yaw": 2.8303}, "source": "observed", "time": 6.6, "condition": "测得以后没有被碰过", "status": "visible"}
+  7.60 s  决定  抓起红色积木：重新定位了 3 次，到用的时候它的位置都已经作废（取得以后过了 1 秒，超过了 0.5 秒的时效）
+  7.70 s  结束  give_up  抓起红色积木：重新定位了 3 次，到用的时候它的位置都已经作废（取得以后过了 1 秒，超过了 0.5 秒的时效）
+          halted true
